@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="374" alt="Tech stack: WordPress, Elementor, HTML5, CSS, JavaScript, PHP, Docker and n8n">
+  <img src="./assets/stack.svg" width="278" alt="Tech stack: WordPress, Elementor, HTML5, CSS, JavaScript, PHP, Docker and n8n">
 </p>
 
 <h4 align="center">Get in touch</h4>
